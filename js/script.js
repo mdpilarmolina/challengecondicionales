@@ -1,12 +1,62 @@
-/*1. Número positivo o negativo: 
-Escribir un programa que determine si un número ingresado por el usuario es 
+/*1. Número positivo o negativo: Escribir un programa que determine si un número ingresado por el usuario es 
 positivo, negativo o cero. */
+let numero = parseFloat(prompt("Por favor, ingresa un número:"));
+if (isNaN(numero)) {
+    console.log("Lo que ingresaste no es un número válido.");
+} else {
+    if (numero > 0) {
+        console.log("El número " + numero + " es positivo.");
+    } else if (numero < 0) {
+        console.log("El número " + numero + " es negativo.");
+    } else {
+        console.log("El número es cero.");
+    }
+}
 //2. Edad para votar: Solicitar la edad del usuario y mostrar si puede votar 
+let edad = parseInt(prompt("Por favor, ingresa tu edad:"));
+
+if (isNaN(edad) || edad < 0) {
+    console.log("Por favor, ingresa una edad válida.");
+} else {
+    if (edad >= 18) {
+        console.log("Tienes " + edad + " años. ¡Ya puedes votar!");
+    } else {
+        console.log("Tienes " + edad + " años. Aún no tienes la edad mínima para votar.");
+    }
+}
 //3. Número par o impar: Comprobar si el número ingresado es par o impar. 
+let num = parseInt(prompt("Por favor, ingresa un número entero:"));
+
+if (isNaN(num)) {
+    console.log("Eso no parece ser un número válido.");
+} else {
+    if (num % 2 === 0) {
+        console.log("El número " + num + " es PAR.");
+    } else {
+        console.log("El número " + num + " es IMPAR.");
+    }
+}
+
 /*4. Contraseña segura 
 Comparar una contraseña ingresada con una contraseña guardada. Mostrar 
 mensaje si coinciden o no.*/
 //5. Mayor de tres números: Pedir tres números al usuario y mostrar cuál es el mayor. 
+let num1 = parseFloat(prompt("Ingresa el primer numero"))
+let num2 = parseFloat(prompt("Ingrese el segundo numero"))
+let num3 = parseFloat(prompt("Ingrese el tercer numero"))
+
+if (isNaN(num1) || isNaN(num2) || isNaN(num3)) {
+  console.log("Por favor ingrese tres numeros validos");
+} else {
+  if(num1 >= num2 && num1 >= num3) {
+    console.log("El numero mayor es el primero: " + num1)
+  } else if (num2 >= num1 && num2 >= num3){
+    console.log("El numero mayor es el segundo " + num2)
+  } else {
+    console.log("El numero  mayor es el tercero" + num3)
+  }
+  
+}
 /*6. Calculadora básica 
 Usar if...else para realizar suma, resta, multiplicación o división según la 
 opción elegida. */
